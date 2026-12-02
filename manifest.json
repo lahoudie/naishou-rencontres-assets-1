@@ -3506,6 +3506,26 @@
       "url": "https://lahoudie.github.io/naishou-rencontres-assets-1/objects/2c39d1a197be3e68a6ae4b860193b6ff9e8acdc600302da9a96e698f9ede405a.webp",
       "sha256": "2c39d1a197be3e68a6ae4b860193b6ff9e8acdc600302da9a96e698f9ede405a",
       "bytes": 103672
+    },
+    "assets/encounters/catalogue/b4fa2f3f48e3122555a52847409eab5d6856c42702f16b4b8aa28b8f11179745.webp": {
+      "url": "https://lahoudie.github.io/naishou-rencontres-assets-1/objects/b4fa2f3f48e3122555a52847409eab5d6856c42702f16b4b8aa28b8f11179745.webp",
+      "sha256": "b4fa2f3f48e3122555a52847409eab5d6856c42702f16b4b8aa28b8f11179745",
+      "bytes": 174806
+    },
+    "assets/encounters/catalogue/988efaa17d52ba4ababfee0dbd30daf18bd240607b0ccbdebfffa43e94d4dae2.webp": {
+      "url": "https://lahoudie.github.io/naishou-rencontres-assets-1/objects/988efaa17d52ba4ababfee0dbd30daf18bd240607b0ccbdebfffa43e94d4dae2.webp",
+      "sha256": "988efaa17d52ba4ababfee0dbd30daf18bd240607b0ccbdebfffa43e94d4dae2",
+      "bytes": 147520
+    },
+    "assets/encounters/catalogue/728355bd1669b88d637542cb402a0ef26b473359162700d091953c06b212d8c4.webp": {
+      "url": "https://lahoudie.github.io/naishou-rencontres-assets-1/objects/728355bd1669b88d637542cb402a0ef26b473359162700d091953c06b212d8c4.webp",
+      "sha256": "728355bd1669b88d637542cb402a0ef26b473359162700d091953c06b212d8c4",
+      "bytes": 313598
+    },
+    "assets/encounters/catalogue/72948ec2903a0ade46d754b84cbe4c7eaa87dc81996bc8d05966fbbb1c85bf8d.webp": {
+      "url": "https://lahoudie.github.io/naishou-rencontres-assets-1/objects/72948ec2903a0ade46d754b84cbe4c7eaa87dc81996bc8d05966fbbb1c85bf8d.webp",
+      "sha256": "72948ec2903a0ade46d754b84cbe4c7eaa87dc81996bc8d05966fbbb1c85bf8d",
+      "bytes": 219938
     }
   }
 }
